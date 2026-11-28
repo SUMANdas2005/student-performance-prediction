@@ -5,6 +5,7 @@ from pathlib import Path
 import joblib
 import pandas as pd
 import streamlit as st
+import streamlit.components.v1 as components
 
 ROOT_DIR = Path(__file__).resolve().parent
 MODELS_DIR = ROOT_DIR / "models"
@@ -154,6 +155,29 @@ st.markdown("""
     label, .stSlider label { color: #cbd5e1 !important; font-size: 0.9rem !important; }
 </style>
 """, unsafe_allow_html=True)
+
+# JS: continuously remove slider value tooltips and tick labels on hover
+components.html("""
+<script>
+const hide = () => {
+  const selectors = [
+    '[data-testid="stThumbValue"]',
+    '[data-testid="stTickBarMin"]',
+    '[data-testid="stTickBarMax"]'
+  ];
+  selectors.forEach(sel => {
+    document.querySelectorAll(sel).forEach(el => {
+      el.style.setProperty('display', 'none', 'important');
+      el.style.setProperty('visibility', 'hidden', 'important');
+      el.style.setProperty('opacity', '0', 'important');
+    });
+  });
+};
+hide();
+const observer = new MutationObserver(hide);
+observer.observe(document.body, { childList: true, subtree: true, attributes: true });
+</script>
+""", height=0)
 
 
 @st.cache_resource
