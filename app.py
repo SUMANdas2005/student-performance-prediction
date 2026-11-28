@@ -68,7 +68,7 @@ st.markdown("""
         margin-bottom: 1rem;
     }
 
-    /* hide slider floating value tooltip */
+    /* hide slider floating value tooltip + min/max labels */
     div[data-testid="stThumbValue"] { display: none !important; }
     [data-testid="stThumbValue"] { display: none !important; }
     .stSlider [data-testid*="Thumb"] span { display: none !important; }
@@ -76,6 +76,10 @@ st.markdown("""
     div[class*="StyledThumbValue"] { display: none !important; }
     div[class*="thumbValue"] { display: none !important; }
     .stSlider [role="slider"] > div { display: none !important; }
+    [data-testid="stTickBarMin"] { display: none !important; }
+    [data-testid="stTickBarMax"] { display: none !important; }
+    div[data-testid="stSlider"] div[class*="StyledTickBar"] { display: none !important; }
+    div[data-testid="stSlider"] p { display: none !important; }
 
     /* ── Sliders ── */
     .stSlider > div > div > div > div { background: #a78bfa !important; }
