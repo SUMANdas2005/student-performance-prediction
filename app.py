@@ -1,5 +1,7 @@
 """Streamlit web application for Student Performance Prediction."""
 
+from pathlib import Path
+
 import joblib
 import pandas as pd
 import streamlit as st
