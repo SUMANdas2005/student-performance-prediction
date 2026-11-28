@@ -1,0 +1,355 @@
+roll_no,name,branch,year_of_study,commute_mode,daily_study_hrs,class_attendance,lab_participation,midterm_score,quiz_avg,assignment_score,coding_practice_hrs,backlogs_count,sleep_duration,screen_time_hrs,family_support,tuition_coaching,extracurricular_club,internet_facility,exam_score
+UNI26100,Swati Bhattacharya,CSE,2,Bus,5.0,78.6,7.8,40.5,38.6,79.3,10.3,1,4.4,4.5,Medium,No,Yes,Yes,67.8
+UNI26101,Aarav Mukherjee,Data Science,2,Hostel,3.6,90.8,7.2,61.7,70.7,63.2,11.0,0,6.0,5.6,High,No,Yes,Yes,86.7
+UNI26102,Nikhil Ghosh,CSE,4,Local Train,4.1,67.1,8.9,46.2,46.1,56.9,7.5,0,6.7,7.0,Medium,No,Yes,Yes,62.4
+UNI26103,Ananya Das,AI & ML,1,Hostel,16.5,75.9,6.1,66.5,75.1,72.7,5.0,0,6.3,5.5,High,No,No,Yes,78.5
+UNI26104,Shreya Das,CSE,4,Bus,7.2,64.8,9.2,83.9,52.6,81.9,2.3,3,8.3,8.1,High,No,Yes,Yes,80.1
+UNI26105,Suman Pal,Data Science,4,Bus,2.0,92.5,7.1,73.3,79.2,84.7,1.9,0,8.0,5.2,Low,No,No,Yes,83.9
+UNI26106,Soumya Saha,CSE,4,Local Train,7.3,90.9,5.9,58.9,74.3,45.1,4.9,1,6.0,1.3,High,Yes,No,Yes,90.7
+UNI26107,Soumya Bhattacharya,AI & ML,2,Walk,2.9,84.0,7.7,71.1,67.2,76.9,1.4,0,8.3,5.3,Medium,No,No,Yes,72.4
+UNI26108,Swati Mukherjee,CSE,3,Local Train,3.6,90.3,7.5,67.6,71.6,90.7,7.4,0,8.8,4.2,Medium,Yes,Yes,No,76.4
+UNI26109,Ananya Chatterjee,AI & ML,2,Hostel,4.5,95.5,7.4,41.7,45.4,83.3,5.9,2,5.0,3.0,Medium,Yes,No,Yes,60.2
+UNI26110,Debjit Sen,Data Science,1,Hostel,5.0,96.6,5.5,52.4,27.7,100.0,1.1,0,6.6,4.2,High,No,No,Yes,73.5
+UNI26111,Soumya Saha,CSE,2,Bus,4.0,99.7,6.7,69.5,56.3,61.8,4.5,0,7.0,3.0,High,Yes,No,Yes,83.3
+UNI26112,Kunal Mukherjee,ECE,4,Bus,4.4,68.5,6.5,60.9,71.1,54.3,7.7,0,8.5,5.3,Medium,No,Yes,Yes,77.0
+UNI26113,Shreya Pal,ECE,2,Local Train,6.3,67.5,8.2,67.2,44.8,84.9,8.6,3,5.2,5.1,Medium,Yes,No,Yes,63.0
+UNI26114,Arjun Ghosh,BCA,3,Bus,8.2,94.5,9.2,76.2,74.2,94.0,5.8,2,6.5,6.2,Medium,Yes,Yes,Yes,86.9
+UNI26115,Shreya Roy,AI & ML,3,Bus,4.7,72.4,8.4,23.3,73.4,57.2,7.0,0,6.1,5.7,Medium,No,No,Yes,66.2
+UNI26116,Sneha Dey,ECE,4,Local Train,5.2,55.0,8.2,85.7,66.1,72.7,6.1,0,5.9,5.7,Medium,No,Yes,Yes,84.9
+UNI26117,Rahul Das,CSE,3,Bus,3.9,72.0,8.9,31.5,68.3,75.5,3.8,0,6.7,2.1,Low,No,No,Yes,64.8
+UNI26118,Debjit Chatterjee,BCA,2,Walk,6.7,91.1,9.1,62.2,62.9,78.1,5.6,2,7.8,4.1,High,Yes,No,No,89.2
+UNI26119,Arjun Chakraborty,CSE,2,Local Train,3.9,71.9,6.2,64.4,66.5,90.4,5.5,1,7.6,1.0,High,No,No,Yes,72.6
+UNI26120,Swati Ghosh,AI & ML,3,Local Train,4.9,87.8,4.8,59.7,45.2,100.0,3.4,1,8.4,5.6,Low,No,No,Yes,75.4
+UNI26121,Ananya Dey,CSE,1,Walk,2.4,81.9,7.2,65.0,80.1,63.7,5.9,1,6.3,4.6,Medium,Yes,Yes,Yes,73.2
+UNI26122,Kunal Mukherjee,ECE,4,Local Train,0.5,60.5,9.6,53.0,69.4,67.5,5.1,0,7.1,5.0,Medium,No,No,Yes,60.8
+UNI26123,Suman Banerjee,AI & ML,4,Local Train,7.7,83.8,4.6,50.3,72.3,50.1,6.3,0,7.5,4.4,High,No,No,Yes,79.5
+UNI26124,Rahul Dey,BCA,1,Local Train,5.8,78.1,5.1,60.3,53.0,83.4,5.2,0,8.5,5.1,Medium,Yes,Yes,Yes,73.2
+UNI26125,Vikram Das,CSE,1,Local Train,5.6,70.9,7.0,64.7,41.9,55.6,5.1,0,5.9,1.0,Medium,Yes,No,Yes,73.7
+UNI26126,Debjit Bhattacharya,ECE,4,Walk,2.6,59.4,5.9,51.0,82.7,73.8,0.0,0,6.9,5.1,Medium,No,Yes,Yes,63.2
+UNI26127,Rahul Mondal,AI & ML,4,Bus,1.5,98.7,8.7,67.1,42.1,78.8,12.2,3,5.8,7.7,Medium,No,No,Yes,56.9
+UNI26128,Megha Dey,CSE,2,Bus,3.7,66.1,7.0,48.1,59.2,91.4,7.3,2,7.3,5.2,High,No,Yes,No,57.3
+UNI26129,Sneha Chatterjee,Data Science,1,Hostel,4.3,51.5,8.4,52.5,62.5,71.2,6.5,2,5.2,3.7,High,No,No,No,60.4
+UNI26130,Vikram Chakraborty,CSE,1,Walk,5.2,88.8,7.4,58.0,67.9,64.9,10.4,0,5.6,6.9,Medium,Yes,No,Yes,89.1
+UNI26131,Tania Saha,AI & ML,3,Hostel,4.1,72.2,7.6,69.0,69.1,62.7,8.2,0,6.9,5.1,,No,No,Yes,83.4
+UNI26132,Vikram Pal,AI & ML,4,Walk,6.1,93.3,4.8,56.9,63.9,86.3,6.6,0,5.7,5.2,Medium,No,No,Yes,83.8
+UNI26133,Ritam Mukherjee,CSE,4,Bus,4.7,76.6,5.7,68.1,42.7,67.0,7.2,0,7.3,8.1,Medium,No,Yes,Yes,69.9
+UNI26134,Ishita Das,AI & ML,1,Walk,4.6,77.8,3.3,87.6,60.1,72.8,10.2,1,6.0,5.4,High,Yes,No,No,80.9
+UNI26135,Rahul Sen,AI & ML,3,Hostel,5.9,85.6,5.5,54.2,62.8,83.1,6.0,0,4.3,3.4,High,No,No,No,82.4
+UNI26136,Subham Mondal,CSE,4,Hostel,3.0,79.5,5.9,82.6,72.3,90.9,1.2,0,6.1,3.0,Low,No,Yes,Yes,77.8
+UNI26137,Sayantan Dey,BCA,3,Local Train,4.7,79.4,7.5,40.7,67.8,88.8,0.7,2,8.1,6.5,High,No,No,Yes,65.6
+UNI26138,Priya Saha,Data Science,2,Bus,3.2,92.0,4.8,72.2,81.2,51.5,9.3,0,7.3,1.6,Medium,Yes,No,Yes,84.0
+UNI26139,Aarav Chatterjee,CSE,1,Bus,3.0,66.2,10.0,58.7,76.8,56.1,4.6,2,7.5,3.6,Medium,No,No,No,63.3
+UNI26140,Priya Nandi,ECE,3,Hostel,6.5,85.2,9.1,95.5,45.1,77.2,6.8,3,4.0,3.3,Low,No,No,Yes,94.7
+UNI26141,Priya Chatterjee,AI & ML,4,Hostel,5.8,81.7,5.0,53.7,65.2,80.4,4.9,0,6.3,6.3,Medium,No,Yes,Yes,79.0
+UNI26142,Ananya Chakraborty,Data Science,3,Walk,5.0,57.2,3.6,48.5,70.8,76.0,6.5,1,7.6,4.1,High,No,Yes,Yes,69.8
+UNI26143,Arjun Nandi,AI & ML,3,Bus,6.2,92.4,4.0,78.6,56.6,91.0,2.7,1,6.6,4.8,Medium,No,No,Yes,82.2
+UNI26144,Priya Chakraborty,Data Science,1,Local Train,4.7,88.0,7.4,68.4,86.9,94.4,6.6,0,7.8,1.1,Medium,No,Yes,Yes,95.0
+UNI26145,Ritam Ghosh,Data Science,4,Bus,6.2,97.9,4.7,63.0,56.0,70.9,0.0,0,7.5,3.6,High,No,No,Yes,80.5
+UNI26146,Rahul Mondal,CSE,2,Bus,2.8,72.3,6.4,23.1,44.8,74.6,4.4,0,6.3,4.5,High,No,Yes,No,55.8
+UNI26147,Shreya Bhattacharya,ECE,4,Walk,3.9,63.7,7.9,68.1,37.6,87.8,1.1,3,8.0,4.4,High,No,No,Yes,52.0
+UNI26148,Debjit Nandi,Data Science,1,Walk,4.7,100.0,7.6,60.0,57.2,84.6,5.2,0,8.6,4.5,Low,No,No,Yes,89.3
+UNI26149,Vikram Mondal,Data Science,4,Bus,2.5,64.8,8.2,63.1,57.3,57.4,5.5,0,7.8,5.6,High,No,Yes,Yes,74.9
+UNI26150,Rahul Mukherjee,CSE,4,Local Train,3.0,67.7,4.6,49.2,58.6,53.2,4.7,0,7.6,5.0,High,No,No,Yes,59.6
+UNI26151,Aarav Das,CSE,4,Hostel,2.1,85.2,8.1,82.6,31.1,46.3,5.6,2,5.6,6.9,Low,Yes,No,No,67.1
+UNI26152,Nikhil Dey,AI & ML,2,Bus,5.2,72.4,8.1,61.4,64.5,71.8,0.0,0,7.1,3.6,Low,No,Yes,Yes,77.6
+UNI26153,Soumya Ghosh,CSE,4,Bus,3.4,83.3,8.6,57.7,81.6,63.4,1.9,0,7.2,4.3,Medium,Yes,Yes,Yes,80.7
+UNI26154,Swati Ghosh,CSE,2,Bus,4.5,60.8,8.4,36.7,54.7,62.0,4.5,0,5.8,3.7,High,No,Yes,Yes,67.9
+UNI26155,Aarav Nandi,Data Science,3,Bus,4.9,55.9,4.6,58.4,73.5,49.6,6.3,0,6.5,7.3,Medium,No,Yes,Yes,68.6
+UNI26156,Subham Mondal,AI & ML,1,Local Train,3.9,70.9,2.5,44.1,55.2,71.1,5.9,0,6.2,6.8,Low,No,No,Yes,65.5
+UNI26157,Tania Dey,Data Science,3,Hostel,4.2,86.7,7.5,83.4,52.2,50.0,0.0,0,8.3,2.1,Medium,No,No,Yes,79.5
+UNI26158,Subham Banerjee,CSE,2,Walk,4.3,77.6,9.8,65.5,84.8,54.9,9.0,0,5.8,2.2,Low,No,Yes,No,75.7
+UNI26159,Aarav Pal,Data Science,3,Hostel,4.8,93.5,5.5,51.8,75.5,66.7,4.8,0,7.1,6.1,High,No,No,Yes,84.9
+UNI26160,Swati Ghosh,CSE,3,Local Train,6.2,74.6,5.5,58.6,78.0,78.5,9.9,0,6.8,6.4,Low,No,No,No,79.3
+UNI26161,Subham Chatterjee,ECE,3,Bus,2.4,80.4,7.2,84.7,99.8,72.3,7.1,0,7.5,5.5,High,Yes,No,Yes,93.8
+UNI26162,Soumya Ghosh,BCA,1,Local Train,4.3,66.2,8.8,63.7,64.9,81.7,8.6,1,6.8,1.9,Medium,No,No,No,74.1
+UNI26163,Megha Basu,Data Science,3,Bus,2.2,59.0,8.2,61.3,64.6,70.8,6.7,0,5.9,3.5,,Yes,Yes,Yes,74.5
+UNI26164,Debjit Saha,AI & ML,2,Bus,6.4,62.2,4.8,91.2,67.1,65.7,3.7,0,7.2,3.3,Medium,No,No,Yes,80.7
+UNI26165,Priya Sen,CSE,3,Local Train,1.2,67.7,6.1,67.4,86.5,67.1,4.3,1,9.1,4.0,Medium,Yes,Yes,Yes,71.3
+UNI26166,Nikhil Banerjee,ECE,3,Walk,4.4,100.0,5.9,76.0,79.2,58.8,7.7,0,7.4,4.2,Medium,No,No,Yes,89.5
+UNI26167,Kunal Das,Data Science,1,Local Train,3.5,61.3,7.9,55.8,51.6,72.2,4.0,1,8.1,1.6,Medium,Yes,No,Yes,63.7
+UNI26168,Soumya Nandi,CSE,2,Hostel,3.2,66.5,8.3,55.4,52.7,88.7,0.0,0,5.1,3.3,Medium,No,Yes,Yes,73.0
+UNI26169,Soumya Chatterjee,Data Science,1,Hostel,5.2,95.8,5.3,75.0,70.6,82.3,5.1,1,8.9,,High,No,No,Yes,89.4
+UNI26170,Nikhil Mondal,CSE,3,Hostel,5.0,69.4,5.4,60.7,72.6,82.0,5.8,0,8.2,1.0,Medium,No,Yes,Yes,81.5
+UNI26171,Shreya Dey,AI & ML,2,Bus,2.6,85.6,7.4,67.2,72.0,77.1,6.4,1,6.8,7.5,Medium,No,No,Yes,75.7
+UNI26172,Debjit Pal,Data Science,1,Hostel,4.8,48.4,6.5,60.4,73.2,75.0,7.2,0,7.7,7.5,Medium,No,No,Yes,70.1
+UNI26173,Ritam Sen,ECE,2,Walk,4.6,65.4,5.5,61.5,62.1,73.1,11.1,2,8.8,3.0,High,Yes,Yes,Yes,68.4
+UNI26174,Tania Saha,CSE,4,Hostel,2.9,84.6,6.1,59.3,74.3,56.3,0.6,0,6.8,3.5,High,No,No,Yes,66.7
+UNI26175,Vikram Mukherjee,CSE,3,Bus,1.8,55.9,8.0,40.4,74.7,55.7,10.4,0,5.7,3.6,Medium,Yes,No,Yes,66.8
+UNI26176,Kunal Bhattacharya,AI & ML,2,Hostel,5.4,80.3,6.3,82.3,51.6,58.2,7.2,2,7.8,3.1,Medium,No,No,Yes,77.2
+UNI26177,Arjun Sen,CSE,4,Bus,5.2,78.4,6.7,51.9,46.1,85.0,5.0,0,6.6,5.5,High,No,No,Yes,69.3
+UNI26178,Kunal Banerjee,BCA,3,Bus,4.9,70.7,5.5,42.3,68.6,62.7,1.0,2,7.5,2.5,Low,Yes,No,Yes,62.9
+UNI26179,Aarav Chatterjee,ECE,2,Bus,3.3,74.4,8.0,62.8,58.9,80.7,5.3,0,6.5,6.2,Medium,No,Yes,No,76.1
+UNI26180,Vikram Chatterjee,Data Science,1,Hostel,6.0,87.1,6.0,51.0,43.4,55.4,6.9,2,5.2,5.6,Medium,No,Yes,No,71.6
+UNI26181,Arjun Nandi,CSE,4,Local Train,9.5,77.3,7.4,81.6,76.6,67.8,4.9,0,6.4,4.5,High,No,No,Yes,99.0
+UNI26182,Ananya Ghosh,CSE,2,Walk,4.4,90.7,7.2,71.7,71.3,57.8,3.7,2,,8.0,Medium,No,No,Yes,77.7
+UNI26183,Ananya Basu,BCA,2,Hostel,4.9,88.1,6.2,52.1,85.9,81.5,3.3,0,5.7,6.0,High,No,Yes,Yes,74.6
+UNI26184,Nikhil Banerjee,CSE,2,Hostel,2.8,97.9,5.4,47.3,64.2,99.6,2.7,0,8.7,3.8,High,No,No,Yes,81.0
+UNI26185,Swati Mukherjee,CSE,3,Local Train,2.8,72.4,6.8,71.8,66.1,54.1,7.0,1,4.6,4.1,High,No,Yes,Yes,76.5
+UNI26186,Tania Ghosh,ECE,1,Bus,6.9,80.1,6.4,50.3,43.3,75.8,6.8,0,5.9,6.6,Medium,No,No,Yes,76.9
+UNI26187,Sayantan Mukherjee,AI & ML,1,Hostel,7.7,64.2,8.7,39.5,86.2,60.0,7.9,0,7.2,3.1,Medium,No,Yes,No,83.2
+UNI26188,Rahul Mondal,AI & ML,3,Hostel,3.7,86.0,5.4,34.9,74.2,81.8,2.7,0,7.1,2.6,Low,Yes,No,Yes,60.6
+UNI26189,Sayantan Saha,AI & ML,3,Walk,3.1,68.7,8.3,72.8,78.4,95.5,9.0,0,7.8,6.0,High,Yes,No,Yes,87.4
+UNI26190,Megha Saha,Data Science,3,Local Train,2.6,85.9,9.1,36.5,61.2,64.3,12.5,0,7.1,5.8,Low,No,No,Yes,68.8
+UNI26191,Debjit Bhattacharya,AI & ML,3,Bus,3.1,74.3,8.1,42.6,64.1,86.0,5.3,0,8.7,3.2,High,No,Yes,No,70.3
+UNI26192,Kunal Sen,ECE,1,Hostel,4.2,75.7,8.3,72.5,69.9,70.2,8.5,0,6.4,8.0,Medium,No,Yes,Yes,85.3
+UNI26193,Ishita Pal,AI & ML,4,Walk,2.1,80.9,6.5,74.3,53.6,61.5,1.1,0,7.6,3.8,High,Yes,No,Yes,79.3
+UNI26194,Sayantan Mukherjee,CSE,4,Bus,3.0,68.3,7.7,42.7,53.3,66.4,12.2,1,6.2,6.4,Medium,No,No,Yes,54.8
+UNI26195,Ananya Mukherjee,CSE,1,Bus,5.6,69.2,7.8,51.7,94.9,88.5,6.9,0,8.2,5.4,Medium,No,No,Yes,85.4
+UNI26196,Ananya Mondal,ECE,2,Local Train,3.8,69.8,4.0,77.0,70.0,78.0,8.7,0,6.7,3.1,High,Yes,No,Yes,82.5
+UNI26197,Subham Saha,CSE,3,Local Train,2.8,70.9,6.4,64.8,54.5,70.9,5.9,1,6.6,4.3,Low,No,No,Yes,70.7
+UNI26198,Vikram Chakraborty,Data Science,2,Hostel,2.2,86.0,4.8,54.0,43.5,69.6,0.3,1,6.9,1.0,High,No,Yes,Yes,64.2
+UNI26199,Subham Mondal,Data Science,4,Bus,5.8,72.8,3.6,63.3,47.2,63.2,6.5,1,5.9,6.3,Low,No,Yes,Yes,73.2
+UNI26200,Soumya Roy,BCA,4,Bus,2.4,70.4,6.9,68.1,69.8,81.3,5.0,0,6.5,4.7,High,No,Yes,Yes,87.9
+UNI26201,Rahul Bhattacharya,CSE,3,Walk,3.8,88.5,7.7,43.8,50.5,100.0,7.8,1,5.1,6.3,High,No,No,Yes,77.0
+UNI26202,Subham Mukherjee,CSE,2,Bus,5.7,86.8,5.8,45.1,48.6,69.7,2.5,0,6.6,3.0,Medium,No,No,Yes,64.0
+UNI26203,Arjun Dey,Data Science,1,Bus,4.9,75.8,7.9,79.2,61.7,57.3,0.0,0,6.8,4.2,High,No,No,Yes,78.0
+UNI26204,Arjun Pal,AI & ML,3,Local Train,4.5,100.0,8.0,89.5,70.2,77.5,4.8,0,7.6,2.1,Medium,Yes,Yes,Yes,97.3
+UNI26205,Megha Basu,CSE,4,Walk,4.5,64.2,7.1,75.9,84.1,79.7,4.0,0,6.4,3.2,High,No,No,Yes,88.2
+UNI26206,Kunal Mukherjee,ECE,4,Local Train,2.6,98.7,6.1,58.4,52.5,87.5,7.2,0,5.5,5.9,Medium,No,No,Yes,75.8
+UNI26207,Sayantan Roy,Data Science,1,Bus,2.9,81.2,8.2,50.6,54.3,54.8,2.4,0,6.9,5.5,Medium,No,No,Yes,66.0
+UNI26208,Nikhil Mukherjee,CSE,3,Hostel,3.3,90.9,10.0,62.4,70.3,76.3,3.9,0,,7.0,Medium,No,No,Yes,83.0
+UNI26209,Tania Chatterjee,CSE,1,Hostel,0.5,73.9,3.3,78.3,57.5,60.0,3.9,1,5.9,6.5,Medium,No,No,Yes,56.7
+UNI26210,Aarav Mukherjee,ECE,4,Local Train,3.4,93.0,8.3,81.6,77.3,91.8,2.8,0,8.8,4.8,Low,No,Yes,Yes,89.1
+UNI26211,Shreya Das,Data Science,1,Hostel,3.9,65.0,4.9,61.3,57.7,82.9,6.7,0,6.6,1.0,High,No,Yes,Yes,75.9
+UNI26212,Sayantan Nandi,BCA,4,Walk,3.9,88.2,8.5,67.9,44.8,69.4,4.2,2,9.5,7.2,High,No,Yes,No,71.4
+UNI26213,Suman Basu,AI & ML,4,Walk,3.9,81.2,8.8,38.4,54.1,54.7,3.5,0,6.5,4.9,Low,No,No,Yes,65.6
+UNI26214,Rahul Chatterjee,CSE,2,Local Train,4.4,89.5,6.3,59.3,41.4,99.4,3.0,0,5.7,10.0,Medium,Yes,Yes,Yes,71.8
+UNI26215,Megha Banerjee,CSE,4,Bus,4.5,71.5,6.2,84.9,56.8,70.0,4.1,0,6.6,7.9,Medium,No,No,No,73.3
+UNI26216,Priya Basu,AI & ML,1,Walk,6.7,83.3,7.0,59.3,71.9,85.1,9.6,0,6.0,5.7,Medium,No,Yes,Yes,97.6
+UNI26217,Tania Mondal,Data Science,4,Local Train,4.3,67.6,7.2,68.8,65.5,44.7,4.3,1,7.7,5.0,High,No,Yes,No,72.3
+UNI26218,Priya Chakraborty,CSE,2,Local Train,5.4,73.1,6.6,75.9,63.0,74.0,3.0,0,6.3,4.0,Medium,No,Yes,Yes,87.4
+UNI26219,Tania Ghosh,AI & ML,4,Hostel,3.1,74.6,9.0,74.6,45.5,83.2,5.3,2,6.9,2.6,Medium,No,No,Yes,67.7
+UNI26220,Vikram Mukherjee,AI & ML,1,Local Train,4.6,69.9,4.2,63.1,53.3,41.2,7.4,2,7.8,3.4,Medium,No,No,Yes,60.6
+UNI26221,Vikram Saha,Data Science,4,Local Train,4.5,71.4,6.1,52.5,58.9,76.0,5.0,0,6.8,4.5,High,Yes,Yes,Yes,67.3
+UNI26222,Soumya Das,CSE,1,Hostel,3.7,61.9,8.2,26.9,68.4,90.3,6.3,0,7.1,2.6,High,No,No,Yes,72.2
+UNI26223,Subham Chatterjee,ECE,4,Hostel,1.4,76.2,6.5,43.0,100.0,51.0,6.9,1,,4.0,Medium,No,No,Yes,61.3
+UNI26224,Swati Chatterjee,AI & ML,2,Bus,1.9,96.6,6.6,56.6,54.4,70.2,7.3,0,8.0,6.5,Medium,No,No,Yes,75.8
+UNI26225,Ananya Basu,ECE,3,Local Train,4.8,100.0,6.5,72.9,78.8,67.1,5.7,3,8.8,2.8,Low,No,Yes,Yes,79.5
+UNI26226,Rahul Mukherjee,ECE,3,Hostel,4.0,67.0,8.7,64.8,47.3,63.1,0.9,2,6.7,4.2,High,Yes,No,Yes,67.0
+UNI26227,Kunal Roy,ECE,3,Local Train,3.7,68.0,8.2,79.8,49.1,63.1,4.7,2,5.8,4.0,Medium,No,No,Yes,70.5
+UNI26228,Kunal Ghosh,CSE,3,Bus,3.0,82.2,4.6,42.0,35.0,59.2,3.1,0,7.1,4.8,High,Yes,Yes,No,66.1
+UNI26229,Megha Mondal,ECE,4,Local Train,4.2,84.3,5.0,33.1,52.9,61.1,7.2,0,8.8,2.9,High,No,Yes,Yes,66.6
+UNI26230,Debjit Sen,CSE,3,Hostel,5.0,61.1,6.3,71.1,80.3,71.1,8.9,0,6.7,3.8,High,No,No,Yes,89.6
+UNI26231,Tania Nandi,AI & ML,3,Walk,7.1,47.9,6.8,89.9,64.2,73.1,3.9,2,8.6,1.0,Low,No,No,Yes,71.6
+UNI26232,Ritam Pal,CSE,1,Hostel,4.1,81.2,8.6,64.7,82.9,53.0,7.2,0,6.0,4.2,High,Yes,Yes,Yes,87.9
+UNI26233,Rahul Saha,AI & ML,1,Local Train,15.2,95.2,6.8,52.8,57.1,63.4,6.1,1,6.7,5.8,High,Yes,No,Yes,71.7
+UNI26234,Ananya Chakraborty,CSE,2,Hostel,4.5,96.3,9.4,75.7,80.5,73.4,4.3,0,8.1,5.8,High,No,No,Yes,92.0
+UNI26235,Rahul Mukherjee,BCA,4,Local Train,6.0,77.8,10.0,84.0,56.2,89.0,9.2,2,7.2,6.5,High,Yes,No,Yes,83.4
+UNI26236,Soumya Nandi,CSE,3,Bus,7.8,95.9,5.4,42.1,77.8,89.2,3.6,0,6.5,2.7,Medium,No,No,Yes,83.3
+UNI26237,Tania Roy,AI & ML,1,Bus,5.0,75.7,7.3,56.0,89.1,71.6,3.0,0,8.9,5.1,Low,Yes,No,No,74.7
+UNI26238,Tania Das,ECE,1,Walk,1.8,59.7,8.9,77.6,61.1,73.6,2.4,0,6.9,4.7,Medium,Yes,Yes,No,71.9
+UNI26239,Sneha Nandi,CSE,3,Bus,4.2,76.1,7.4,65.5,44.3,51.9,8.2,0,7.1,4.1,Low,Yes,No,No,69.2
+UNI26240,Shreya Mukherjee,Data Science,1,Bus,2.3,91.3,7.6,48.8,92.1,73.1,2.8,1,6.7,5.1,High,Yes,Yes,Yes,65.4
+UNI26241,Ritam Dey,AI & ML,4,Local Train,2.6,79.6,6.2,56.8,51.5,45.2,2.8,0,6.0,4.7,High,No,No,Yes,75.8
+UNI26242,Arjun Basu,ECE,1,Hostel,7.0,70.5,6.0,47.4,56.0,66.5,8.2,0,7.1,2.9,High,Yes,No,Yes,85.4
+UNI26243,Aarav Das,Data Science,3,Local Train,3.6,78.6,7.4,38.2,59.9,53.4,6.1,1,8.4,7.5,Medium,Yes,Yes,Yes,56.7
+UNI26244,Nikhil Sen,ECE,4,Walk,3.0,82.3,8.8,66.5,78.2,61.2,4.5,0,6.8,7.5,High,Yes,Yes,Yes,78.5
+UNI26245,Ishita Chakraborty,ECE,3,Bus,6.3,79.7,5.1,40.9,74.9,73.9,2.5,0,8.3,2.4,High,No,No,Yes,78.3
+UNI26246,Aarav Basu,Data Science,3,Local Train,4.3,81.8,6.8,59.6,74.4,74.9,5.7,0,6.0,5.6,Medium,No,Yes,Yes,80.7
+UNI26247,Sneha Das,AI & ML,2,Hostel,2.3,82.8,10.0,46.6,60.4,89.8,1.8,0,7.2,3.4,Medium,No,No,Yes,66.3
+UNI26248,Shreya Basu,CSE,1,Bus,4.2,91.8,6.7,68.4,61.6,75.1,5.6,0,7.7,6.0,High,No,No,Yes,79.8
+UNI26249,Subham Chatterjee,CSE,2,Hostel,1.9,79.6,7.3,55.7,76.9,64.7,5.4,1,7.5,3.2,High,No,Yes,Yes,71.6
+UNI26250,Ananya Saha,ECE,2,Hostel,2.8,75.9,8.5,57.3,89.6,81.0,4.8,2,6.7,,High,No,Yes,Yes,82.8
+UNI26251,Nikhil Chatterjee,CSE,3,Local Train,4.4,82.6,8.1,36.8,45.8,48.3,5.6,1,4.8,5.5,High,No,Yes,Yes,65.7
+UNI26252,Aarav Mondal,ECE,4,Hostel,0.5,85.6,6.7,65.0,83.4,95.6,6.8,1,6.8,3.6,High,No,Yes,Yes,73.3
+UNI26253,Kunal Chakraborty,AI & ML,3,Walk,5.3,55.3,6.6,54.3,79.1,41.6,0.0,0,7.9,5.0,High,No,Yes,Yes,65.3
+UNI26254,Sneha Nandi,CSE,4,Local Train,4.6,92.8,9.8,48.5,74.6,81.2,1.9,1,7.6,3.8,Low,No,No,Yes,76.7
+UNI26255,Arjun Basu,CSE,3,Hostel,5.5,100.0,5.3,67.9,54.2,79.5,7.2,3,6.8,2.6,Medium,Yes,No,Yes,70.0
+UNI26256,Ishita Pal,AI & ML,2,Local Train,3.5,78.3,4.6,75.6,66.2,63.6,4.5,0,8.4,1.0,Medium,No,No,Yes,83.8
+UNI26257,Kunal Dey,CSE,4,Hostel,4.8,85.9,9.0,88.0,70.6,65.5,7.5,1,5.8,6.4,Low,No,No,Yes,83.7
+UNI26258,Arjun Bhattacharya,AI & ML,2,Local Train,2.6,68.3,9.3,64.2,55.2,50.8,10.1,0,7.4,5.1,Medium,No,Yes,Yes,68.4
+UNI26259,Sneha Pal,ECE,4,Local Train,2.7,86.7,5.3,64.8,82.5,73.4,9.6,1,8.8,1.0,Medium,No,No,No,79.6
+UNI26260,Swati Mondal,AI & ML,3,Local Train,4.3,66.9,8.6,46.2,57.8,79.4,8.0,1,8.7,2.6,Low,No,Yes,Yes,66.8
+UNI26261,Kunal Dey,AI & ML,3,Hostel,4.2,80.3,7.7,50.4,88.0,64.2,5.3,1,9.1,4.1,Low,Yes,Yes,Yes,69.9
+UNI26262,Debjit Chakraborty,BCA,4,Hostel,4.2,85.4,6.8,79.7,42.5,77.8,8.6,3,5.6,6.9,Medium,No,Yes,Yes,68.0
+UNI26263,Rahul Pal,CSE,3,Local Train,6.3,67.7,7.2,54.1,44.3,81.4,3.2,2,6.5,5.8,High,Yes,No,Yes,80.2
+UNI26264,Kunal Das,AI & ML,2,Hostel,3.7,63.5,10.0,90.1,36.5,61.0,5.6,0,7.1,6.0,Medium,No,Yes,Yes,81.3
+UNI26265,Aarav Banerjee,BCA,4,Walk,4.9,73.4,8.4,41.7,75.6,83.8,4.3,0,7.8,5.2,High,No,No,Yes,77.8
+UNI26266,Ritam Sen,AI & ML,4,Bus,4.7,70.6,8.1,59.0,51.4,78.3,3.6,0,5.6,4.5,Low,No,No,Yes,66.0
+UNI26267,Sayantan Banerjee,Data Science,3,Bus,4.4,73.7,8.0,58.5,52.6,72.8,2.8,0,7.3,4.8,High,Yes,Yes,Yes,85.7
+UNI26268,Sayantan Basu,AI & ML,4,Local Train,4.8,63.6,6.0,50.9,78.6,82.6,6.3,2,6.0,5.3,Medium,No,No,Yes,59.6
+UNI26269,Sneha Dey,CSE,2,Walk,1.4,92.0,6.5,56.7,91.0,76.2,0.5,3,6.8,3.5,High,No,No,Yes,60.7
+UNI26270,Nikhil Chakraborty,Data Science,2,Bus,3.3,74.4,6.8,58.6,53.6,61.6,0.0,0,5.2,,Medium,Yes,No,No,68.4
+UNI26271,Debjit Das,BCA,4,Bus,5.9,83.7,5.5,64.4,85.4,62.8,8.0,0,7.6,5.2,Low,No,No,Yes,84.0
+UNI26272,Rahul Mondal,BCA,1,Hostel,3.7,56.8,8.0,60.3,73.0,75.0,6.2,2,4.8,4.2,Low,No,No,Yes,63.5
+UNI26273,Sneha Sen,Data Science,4,Walk,5.3,70.3,9.2,78.2,64.7,87.3,7.5,0,7.4,1.8,Medium,Yes,Yes,Yes,86.3
+UNI26274,Aarav Sen,AI & ML,4,Walk,4.9,98.7,6.9,98.0,46.9,74.3,4.7,0,5.5,4.1,Low,No,No,Yes,90.8
+UNI26275,Sayantan Basu,Data Science,4,Hostel,0.5,66.5,5.6,73.6,43.7,66.3,6.4,0,6.0,6.6,Medium,No,No,Yes,59.0
+UNI26276,Swati Roy,BCA,1,Bus,2.1,81.6,5.7,68.1,65.8,72.4,3.6,2,7.6,2.9,Medium,Yes,Yes,Yes,60.4
+UNI26277,Kunal Bhattacharya,BCA,1,Walk,3.1,100.0,10.0,46.0,66.8,55.3,3.5,0,7.3,3.9,Medium,No,Yes,Yes,71.8
+UNI26278,Megha Roy,CSE,2,Bus,3.1,77.9,6.0,53.1,54.5,87.8,1.7,1,5.5,3.7,Medium,No,No,Yes,69.8
+UNI26279,Tania Chatterjee,BCA,3,Bus,3.5,97.5,4.9,34.8,50.0,91.6,10.4,0,4.3,2.9,High,No,No,Yes,75.0
+UNI26280,Rahul Nandi,Data Science,3,Bus,3.5,66.3,4.4,69.6,45.1,95.1,2.2,0,7.1,3.2,High,No,Yes,Yes,71.9
+UNI26281,Debjit Nandi,ECE,1,Local Train,2.9,71.7,6.2,38.3,70.2,84.2,9.7,1,7.1,4.1,High,No,Yes,Yes,70.2
+UNI26282,Ishita Roy,CSE,3,Local Train,3.1,77.1,9.3,72.8,75.0,62.3,1.4,1,5.2,6.1,High,No,No,Yes,82.3
+UNI26283,Arjun Sen,BCA,2,Hostel,1.0,70.9,9.3,49.8,75.6,69.9,2.3,0,8.9,4.7,High,Yes,No,Yes,62.3
+UNI26284,Soumya Chatterjee,ECE,2,Bus,7.3,82.4,8.1,67.7,74.1,66.2,8.6,0,7.9,6.0,Medium,No,No,Yes,84.5
+UNI26285,Suman Mukherjee,CSE,2,Local Train,6.4,54.8,5.8,70.3,56.7,77.7,6.7,0,5.3,4.1,Low,Yes,No,No,87.9
+UNI26286,Rahul Pal,AI & ML,3,Local Train,5.6,64.1,8.6,31.8,88.9,90.5,6.2,0,7.9,4.7,High,No,Yes,Yes,74.9
+UNI26287,Sneha Basu,CSE,1,Local Train,4.0,94.9,6.7,49.3,49.7,37.4,2.3,0,5.4,1.7,Medium,No,No,Yes,73.5
+UNI26288,Ishita Mukherjee,Data Science,4,Local Train,2.7,79.4,8.2,67.7,73.4,77.4,7.9,1,8.6,5.3,Medium,No,No,Yes,70.8
+UNI26289,Priya Chatterjee,Data Science,4,Local Train,8.1,84.2,10.0,69.6,58.8,75.2,2.5,0,8.8,6.1,Medium,No,No,Yes,93.4
+UNI26290,Ritam Bhattacharya,Data Science,2,Local Train,2.7,99.7,6.7,74.8,48.1,75.6,5.9,1,8.9,4.6,Low,No,No,Yes,76.4
+UNI26291,Vikram Mondal,ECE,3,Bus,6.4,55.2,4.6,56.5,55.1,80.9,2.9,0,5.5,6.4,Low,Yes,No,Yes,67.7
+UNI26292,Aarav Dey,ECE,1,Hostel,4.7,39.1,10.0,60.5,73.0,59.5,9.6,0,6.5,6.6,High,Yes,Yes,Yes,83.5
+UNI26293,Soumya Mondal,CSE,2,Hostel,2.7,100.0,6.8,90.6,81.2,84.8,6.2,0,5.5,4.8,Medium,No,No,Yes,87.5
+UNI26294,Ritam Mukherjee,ECE,3,Bus,2.9,60.0,6.8,65.2,69.7,76.1,9.0,0,5.8,5.3,Low,Yes,No,Yes,74.4
+UNI26295,Aarav Ghosh,AI & ML,4,Hostel,3.5,78.9,4.2,75.2,20.8,68.8,4.6,0,9.2,8.0,Medium,Yes,No,Yes,69.2
+UNI26296,Priya Saha,CSE,2,Local Train,3.2,56.7,8.5,57.8,75.9,71.9,2.9,0,7.1,3.1,,No,No,No,73.4
+UNI26297,Sayantan Bhattacharya,AI & ML,1,Hostel,1.9,44.6,9.0,37.9,33.0,65.6,0.9,0,6.6,5.2,Medium,No,No,No,50.7
+UNI26298,Swati Chatterjee,AI & ML,4,Local Train,4.8,76.8,7.6,69.5,93.8,72.9,5.8,3,6.7,7.8,High,No,Yes,Yes,68.1
+UNI26299,Vikram Das,ECE,2,Bus,2.7,83.8,9.1,70.7,68.1,79.8,8.6,2,6.0,3.4,High,Yes,No,Yes,82.3
+UNI26300,Suman Pal,ECE,1,Hostel,5.4,67.0,6.4,77.1,67.1,53.8,6.6,1,6.3,,Medium,No,Yes,No,71.8
+UNI26301,Soumya Mukherjee,CSE,4,Bus,3.9,44.7,9.6,47.6,80.0,66.8,2.9,0,7.5,4.8,High,No,Yes,No,69.3
+UNI26302,Aarav Chakraborty,AI & ML,1,Hostel,4.4,81.7,8.5,50.7,60.6,65.1,3.7,0,6.6,3.4,Medium,Yes,No,Yes,79.6
+UNI26303,Swati Pal,ECE,3,Hostel,4.3,100.0,10.0,27.4,61.0,71.2,3.7,0,6.5,5.6,High,No,No,Yes,70.6
+UNI26304,Rahul Pal,Data Science,2,Hostel,3.5,55.2,4.1,71.0,59.2,67.7,4.9,0,6.7,6.0,Medium,No,Yes,Yes,70.0
+UNI26305,Sneha Pal,ECE,4,Walk,4.0,87.6,4.9,75.0,66.8,47.1,7.1,0,7.0,3.8,High,Yes,No,No,85.6
+UNI26306,Ritam Basu,Data Science,4,Bus,4.4,81.3,8.7,51.2,66.1,78.1,5.4,0,6.7,5.0,High,No,No,Yes,72.6
+UNI26307,Priya Chakraborty,CSE,2,Bus,7.8,53.6,7.8,54.9,68.3,88.2,7.1,0,6.4,4.0,Low,No,No,Yes,82.3
+UNI26308,Swati Saha,AI & ML,1,Hostel,2.1,90.8,5.5,58.6,20.0,61.9,6.3,0,6.4,3.6,Medium,Yes,No,No,74.3
+UNI26309,Ishita Saha,AI & ML,1,Hostel,3.0,80.1,7.3,87.4,63.5,73.9,2.0,2,7.4,5.3,Low,No,Yes,Yes,67.7
+UNI26310,Megha Chakraborty,ECE,3,Local Train,3.5,75.8,8.8,76.5,40.9,62.0,5.3,0,6.5,6.4,Low,No,Yes,Yes,81.7
+UNI26311,Kunal Mondal,AI & ML,2,Bus,2.1,94.3,9.2,80.2,100.0,74.4,2.0,1,6.7,3.2,Medium,No,No,Yes,87.8
+UNI26312,Ishita Chakraborty,CSE,4,Hostel,2.0,78.1,7.6,59.6,76.8,68.7,5.3,1,6.2,4.3,High,No,Yes,No,72.6
+UNI26313,Sneha Dey,Data Science,3,Hostel,1.7,94.3,7.3,54.9,78.9,86.9,6.3,0,6.8,8.2,Medium,Yes,No,No,77.3
+UNI26314,Sneha Banerjee,AI & ML,4,Local Train,4.0,100.0,8.0,79.6,72.0,63.9,2.7,0,7.5,5.7,Medium,Yes,No,Yes,87.4
+UNI26315,Ananya Chatterjee,AI & ML,4,Walk,3.3,80.5,7.1,35.5,75.0,80.6,1.1,0,4.9,2.0,Medium,No,No,No,67.6
+UNI26316,Nikhil Chatterjee,BCA,4,Bus,4.4,83.5,10.0,70.2,51.4,61.7,5.6,1,7.1,6.0,Medium,No,Yes,No,80.2
+UNI26317,Nikhil Saha,Data Science,4,Bus,1.8,70.4,6.4,41.2,76.7,64.2,4.7,0,7.6,2.5,High,Yes,No,Yes,60.9
+UNI26318,Rahul Mondal,Data Science,4,Hostel,2.7,97.8,7.2,74.6,77.8,73.2,8.5,0,6.9,1.9,Medium,Yes,No,No,92.3
+UNI26319,Subham Bhattacharya,BCA,4,Hostel,5.6,61.9,6.8,70.1,67.6,49.0,3.1,1,6.2,4.5,High,No,Yes,Yes,73.9
+UNI26320,Arjun Dey,Data Science,2,Bus,5.3,71.2,10.0,47.8,76.5,59.3,9.9,3,8.0,7.1,Medium,No,No,Yes,71.1
+UNI26321,Shreya Ghosh,BCA,2,Local Train,1.6,77.2,6.2,65.5,80.9,83.2,7.0,1,8.0,6.3,Medium,No,Yes,Yes,77.0
+UNI26322,Arjun Mukherjee,Data Science,3,Hostel,5.4,75.6,8.8,43.9,65.2,62.1,0.5,0,5.9,7.2,Low,No,Yes,Yes,73.0
+UNI26323,Tania Ghosh,Data Science,4,Local Train,3.2,68.7,7.1,45.2,48.1,52.9,3.0,2,7.4,6.1,High,No,Yes,Yes,58.1
+UNI26324,Swati Dey,CSE,1,Hostel,2.3,89.4,6.4,55.7,77.3,51.7,5.1,2,7.2,4.0,High,No,No,Yes,60.8
+UNI26325,Priya Chatterjee,CSE,4,Bus,5.3,74.0,3.4,49.8,87.9,72.7,4.7,0,4.6,5.5,High,No,Yes,Yes,81.1
+UNI26326,Ritam Mondal,AI & ML,2,Local Train,5.5,50.0,7.1,77.8,47.0,63.8,2.4,0,7.3,7.8,High,No,No,Yes,79.1
+UNI26327,Arjun Sen,CSE,2,Bus,0.5,93.1,10.0,95.3,82.5,72.3,0.0,0,5.4,8.2,High,No,No,No,85.0
+UNI26328,Debjit Mondal,CSE,2,Walk,5.5,100.0,5.9,62.0,68.9,32.6,4.1,1,6.9,1.8,High,Yes,Yes,No,85.3
+UNI26329,Megha Saha,Data Science,1,Local Train,3.3,70.7,1.9,61.9,74.3,60.4,4.3,0,5.3,5.2,High,No,No,Yes,70.9
+UNI26330,Shreya Banerjee,Data Science,2,Local Train,3.2,95.7,7.7,73.9,77.7,60.6,6.7,0,7.5,3.4,Medium,Yes,No,Yes,83.3
+UNI26331,Aarav Chakraborty,CSE,1,Bus,3.5,71.1,5.0,56.8,49.1,81.9,5.6,0,9.5,6.3,High,Yes,Yes,Yes,73.0
+UNI26332,Suman Roy,CSE,4,Hostel,5.8,65.1,3.9,69.1,69.4,83.7,1.8,1,6.2,5.8,High,No,No,Yes,78.0
+UNI26333,Sayantan Mondal,Data Science,4,Bus,6.1,66.0,6.2,31.8,80.4,80.6,7.3,3,5.9,4.6,High,No,No,Yes,59.8
+UNI26334,Shreya Ghosh,AI & ML,3,Hostel,4.6,99.3,4.7,50.8,86.4,43.4,3.2,0,5.1,3.4,High,No,No,No,77.9
+UNI26335,Ritam Das,Data Science,4,Walk,5.3,95.8,9.0,37.2,78.1,83.1,7.9,1,5.8,5.4,Medium,No,Yes,No,75.6
+UNI26336,Rahul Chatterjee,CSE,1,Walk,7.4,87.0,7.5,31.2,51.0,88.1,3.6,1,8.0,4.5,High,Yes,No,Yes,75.6
+UNI26337,Soumya Nandi,ECE,2,Bus,4.0,64.8,8.2,77.0,68.1,60.2,3.4,0,6.9,4.9,Medium,No,Yes,Yes,84.9
+UNI26338,Soumya Das,CSE,4,Local Train,2.4,88.4,5.9,57.0,61.3,75.2,5.0,0,5.0,4.4,High,No,No,Yes,69.6
+UNI26339,Nikhil Dey,AI & ML,4,Local Train,4.9,63.9,6.9,86.9,66.0,77.2,7.3,1,6.6,5.2,Medium,No,Yes,Yes,85.3
+UNI26340,Shreya Pal,AI & ML,2,Bus,5.1,86.1,6.1,85.9,81.7,65.5,5.8,3,6.5,4.7,Medium,Yes,No,Yes,80.1
+UNI26341,Aarav Sen,Data Science,1,Hostel,3.8,70.9,7.5,60.8,44.1,73.1,1.1,0,7.6,6.1,Medium,No,No,Yes,67.9
+UNI26342,Swati Sen,BCA,1,Bus,3.7,70.6,3.0,55.1,72.9,60.0,7.9,0,6.3,1.0,Medium,Yes,No,Yes,77.0
+UNI26343,Kunal Ghosh,CSE,3,Bus,7.5,71.2,7.0,49.7,71.7,73.5,3.0,0,7.3,4.2,High,Yes,No,Yes,75.9
+UNI26344,Ritam Bhattacharya,CSE,3,Local Train,3.6,51.1,8.9,22.7,50.4,69.5,0.7,0,6.8,3.8,High,No,No,Yes,58.8
+UNI26345,Nikhil Banerjee,CSE,1,Local Train,2.6,55.2,10.0,53.2,82.0,75.0,0.0,1,5.0,5.2,High,No,No,Yes,67.7
+UNI26346,Arjun Ghosh,ECE,3,Hostel,0.5,76.0,8.5,57.4,56.2,97.7,8.9,0,5.7,6.1,,No,No,Yes,68.6
+UNI26347,Megha Basu,AI & ML,4,Walk,5.3,64.0,7.3,51.0,65.7,56.6,9.6,0,8.3,5.0,Low,No,No,Yes,72.9
+UNI26348,Suman Basu,BCA,2,Hostel,6.1,88.7,3.9,46.2,26.0,87.9,3.4,1,7.3,4.7,High,Yes,No,Yes,67.5
+UNI26349,Ishita Chakraborty,CSE,1,Hostel,2.2,93.3,7.3,60.4,81.9,72.7,4.1,0,7.1,3.7,Medium,Yes,No,Yes,73.2
+UNI26350,Ritam Sen,AI & ML,1,Hostel,5.0,57.7,3.5,55.8,60.8,71.6,4.8,0,6.9,5.9,High,No,Yes,Yes,66.4
+UNI26351,Aarav Bhattacharya,ECE,3,Bus,3.5,58.4,5.4,63.9,60.3,41.9,1.3,0,5.1,7.9,Low,No,Yes,Yes,60.8
+UNI26352,Megha Basu,AI & ML,3,Walk,4.2,75.8,6.6,45.9,87.0,85.0,5.4,0,6.6,5.4,Medium,No,No,Yes,67.9
+UNI26353,Aarav Saha,AI & ML,2,Local Train,3.1,100.0,6.5,91.8,35.9,55.2,6.7,0,7.4,5.0,High,Yes,No,Yes,82.9
+UNI26354,Ishita Mukherjee,ECE,3,Bus,4.0,67.7,8.6,70.4,78.1,58.2,3.7,1,7.7,5.4,Medium,Yes,No,Yes,79.4
+UNI26355,Swati Pal,AI & ML,3,Walk,5.4,84.4,6.5,59.1,80.9,67.6,5.7,0,8.1,3.6,Low,No,Yes,Yes,79.8
+UNI26356,Aarav Das,BCA,4,Walk,3.2,56.4,4.7,49.2,35.0,66.9,3.8,0,7.3,3.2,High,No,No,Yes,55.9
+UNI26357,Ananya Sen,CSE,4,Bus,3.0,66.1,6.1,46.2,69.0,59.3,8.0,0,,3.1,Medium,No,No,Yes,72.9
+UNI26358,Rahul Sen,Data Science,3,Local Train,2.4,84.1,5.6,74.3,59.3,91.8,2.3,0,,4.9,Medium,Yes,Yes,Yes,75.7
+UNI26359,Priya Mondal,Data Science,2,Walk,5.9,74.7,8.9,55.1,49.2,80.9,3.6,0,8.5,5.9,Medium,No,Yes,Yes,73.4
+UNI26360,Ananya Sen,BCA,2,Hostel,2.7,84.3,4.3,62.5,45.5,100.0,9.3,1,5.8,5.1,Medium,Yes,Yes,Yes,67.4
+UNI26361,Swati Ghosh,CSE,4,Bus,5.1,79.4,6.1,68.3,76.0,61.2,5.5,0,7.3,4.0,High,No,No,Yes,89.2
+UNI26362,Ishita Dey,ECE,2,Local Train,2.1,77.6,8.6,53.0,82.7,60.6,12.2,1,6.6,5.7,Low,Yes,Yes,Yes,69.0
+UNI26363,Priya Pal,Data Science,2,Bus,0.7,77.3,5.4,65.7,48.1,99.1,7.2,0,8.3,4.0,High,Yes,Yes,Yes,73.2
+UNI26364,Kunal Mukherjee,ECE,4,Bus,3.2,95.6,7.7,31.9,50.7,53.9,8.5,0,6.8,5.2,High,No,Yes,Yes,69.7
+UNI26365,Suman Chakraborty,Data Science,2,Hostel,4.4,76.9,7.0,46.3,77.5,75.6,6.9,0,7.7,3.6,Medium,No,No,Yes,75.6
+UNI26366,Subham Ghosh,AI & ML,4,Walk,5.8,88.9,6.4,30.8,100.0,67.5,2.7,0,6.2,5.2,High,Yes,Yes,Yes,80.6
+UNI26367,Ishita Banerjee,ECE,1,Walk,5.3,74.2,3.8,55.1,41.5,68.2,7.8,2,8.3,2.9,Low,Yes,Yes,Yes,60.4
+UNI26368,Swati Saha,CSE,2,Hostel,4.6,78.9,7.0,54.8,42.9,52.0,2.0,0,8.0,1.7,High,No,No,Yes,74.6
+UNI26369,Ananya Mondal,CSE,1,Local Train,0.5,63.7,6.0,89.7,48.5,62.4,0.1,3,8.7,5.5,High,No,Yes,Yes,49.9
+UNI26370,Ananya Banerjee,Data Science,4,Local Train,4.8,50.3,7.5,49.1,48.8,99.3,6.2,0,6.6,7.1,Medium,No,No,No,67.9
+UNI26371,Ananya Sen,ECE,1,Bus,1.7,72.1,4.4,63.9,82.7,74.2,8.0,1,8.0,3.8,Medium,No,No,Yes,60.2
+UNI26372,Ritam Sen,ECE,4,Bus,3.0,78.8,7.9,68.2,49.4,93.1,8.7,3,7.7,1.0,High,Yes,Yes,Yes,71.6
+UNI26373,Subham Pal,AI & ML,4,Bus,6.9,71.3,8.2,83.8,99.2,63.2,6.2,0,8.2,6.6,High,Yes,Yes,Yes,99.0
+UNI26374,Arjun Dey,Data Science,1,Local Train,5.7,84.6,9.5,68.7,72.1,73.9,4.8,0,7.8,4.8,High,No,Yes,Yes,91.8
+UNI26375,Sayantan Mondal,Data Science,1,Bus,2.3,67.1,6.1,73.4,80.7,81.1,4.6,0,7.2,8.7,High,Yes,Yes,Yes,77.6
+UNI26376,Arjun Banerjee,CSE,4,Local Train,3.5,59.4,5.7,90.1,74.7,80.9,6.6,0,8.3,7.2,Low,Yes,No,Yes,82.5
+UNI26377,Shreya Basu,ECE,3,Local Train,5.3,58.3,8.6,34.7,49.2,69.4,8.0,1,4.0,3.6,Low,No,No,No,58.1
+UNI26378,Tania Chatterjee,BCA,3,Walk,3.8,86.0,5.1,52.2,43.7,73.0,5.1,1,6.6,4.5,Medium,No,Yes,No,52.0
+UNI26379,Tania Dey,AI & ML,3,Local Train,3.7,66.7,5.4,55.4,79.6,87.4,6.9,2,6.0,5.5,Low,No,No,Yes,67.7
+UNI26380,Priya Pal,CSE,4,Hostel,2.3,77.5,6.4,60.3,83.9,76.6,8.5,1,8.2,3.5,High,Yes,Yes,No,75.3
+UNI26381,Swati Bhattacharya,Data Science,3,Hostel,4.9,59.0,4.9,51.3,71.8,47.3,8.6,0,6.8,7.4,Medium,No,Yes,Yes,64.3
+UNI26382,Priya Basu,ECE,4,Bus,5.1,66.0,9.6,78.4,65.2,63.6,8.5,0,7.8,5.8,High,Yes,Yes,Yes,88.7
+UNI26383,Soumya Nandi,Data Science,2,Hostel,2.8,77.0,8.7,51.5,66.7,56.6,7.5,0,7.1,3.2,High,No,Yes,Yes,78.7
+UNI26384,Arjun Saha,BCA,1,Bus,0.8,91.2,3.1,51.0,68.6,48.4,10.2,1,8.2,7.1,High,No,Yes,Yes,53.6
+UNI26385,Vikram Saha,BCA,1,Bus,7.0,63.3,3.1,68.7,44.4,83.4,2.4,0,7.9,2.3,High,Yes,Yes,Yes,84.6
+UNI26386,Suman Pal,Data Science,4,Hostel,3.0,58.3,5.8,49.5,66.2,87.1,10.0,1,7.0,5.7,High,No,No,Yes,68.7
+UNI26387,Kunal Sen,Data Science,1,Hostel,4.8,76.9,7.9,44.6,65.2,61.3,5.2,0,7.6,2.3,Low,No,No,Yes,68.9
+UNI26388,Megha Ghosh,CSE,1,Hostel,2.7,79.1,8.2,40.5,37.8,67.7,0.4,0,7.0,6.4,High,No,No,Yes,64.0
+UNI26389,Soumya Pal,AI & ML,3,Hostel,2.9,71.4,9.5,59.1,23.6,99.8,5.4,0,6.5,3.2,Low,Yes,No,Yes,68.4
+UNI26390,Megha Dey,ECE,1,Walk,5.6,92.9,7.5,77.5,61.2,69.9,6.0,2,7.5,3.6,Low,Yes,No,Yes,86.0
+UNI26391,Rahul Das,AI & ML,4,Bus,3.6,54.7,5.1,73.9,33.6,70.9,1.0,3,8.7,5.2,Medium,Yes,Yes,Yes,53.2
+UNI26392,Megha Saha,CSE,2,Walk,5.3,66.3,7.8,68.4,28.9,76.5,5.1,0,7.9,5.2,Medium,No,No,Yes,72.4
+UNI26393,Ishita Dey,CSE,2,Hostel,5.4,77.0,4.9,63.1,38.4,90.4,0.0,2,6.1,5.3,Medium,Yes,No,No,66.4
+UNI26394,Arjun Pal,CSE,2,Local Train,3.3,65.6,5.5,52.3,68.1,79.2,10.1,3,,4.8,High,Yes,No,No,50.6
+UNI26395,Suman Ghosh,Data Science,2,Bus,4.6,81.3,4.1,59.7,64.4,87.2,4.2,0,6.1,2.8,High,Yes,No,Yes,81.7
+UNI26396,Ananya Basu,BCA,3,Local Train,5.3,77.0,5.4,41.6,66.3,58.6,5.0,0,4.0,4.2,High,Yes,Yes,Yes,74.1
+UNI26397,Kunal Basu,AI & ML,4,Local Train,6.1,73.7,5.9,63.7,91.3,84.2,7.9,0,5.9,4.6,High,Yes,Yes,Yes,99.0
+UNI26398,Ishita Ghosh,ECE,1,Bus,3.7,100.0,6.0,77.1,73.1,71.0,5.0,0,7.2,5.1,Medium,Yes,No,Yes,89.7
+UNI26399,Sayantan Nandi,CSE,1,Local Train,4.1,64.1,10.0,35.3,89.0,60.9,1.2,1,5.4,3.5,High,Yes,No,Yes,72.9
+UNI26400,Tania Pal,ECE,3,Hostel,2.6,73.5,7.2,82.2,68.0,79.9,0.0,0,7.2,5.9,Medium,No,No,No,71.5
+UNI26401,Rahul Das,BCA,3,Local Train,5.4,83.3,7.6,26.7,81.6,100.0,7.0,0,8.3,3.8,Medium,No,No,Yes,72.0
+UNI26402,Swati Banerjee,AI & ML,2,Bus,4.3,67.2,7.3,48.8,89.4,75.3,7.4,0,6.9,3.4,High,No,No,Yes,72.2
+UNI26403,Soumya Mondal,AI & ML,4,Hostel,2.0,78.7,9.9,43.9,95.9,86.7,3.7,0,7.5,2.8,,Yes,No,Yes,79.0
+UNI26404,Rahul Bhattacharya,BCA,2,Hostel,3.6,88.1,5.3,49.7,61.7,68.6,0.0,1,6.7,2.8,Medium,No,Yes,Yes,60.8
+UNI26405,Kunal Chatterjee,CSE,2,Hostel,3.9,79.8,8.4,55.4,46.4,50.5,6.0,0,4.4,2.7,Medium,No,No,No,63.6
+UNI26406,Aarav Mondal,BCA,4,Local Train,3.2,86.6,5.5,81.1,65.9,79.9,4.9,0,7.2,3.4,Low,Yes,Yes,No,85.9
+UNI26407,Sayantan Das,BCA,2,Bus,3.0,72.1,6.8,45.0,86.1,58.2,6.8,0,6.1,7.1,High,No,Yes,No,71.4
+UNI26408,Tania Dey,BCA,4,Bus,1.5,73.6,7.9,46.3,89.5,69.1,2.6,0,7.3,4.6,Medium,No,Yes,Yes,64.3
+UNI26409,Ananya Banerjee,ECE,2,Local Train,4.3,100.0,4.6,49.2,67.0,99.7,0.0,1,4.8,7.7,Medium,No,No,Yes,68.4
+UNI26410,Nikhil Bhattacharya,AI & ML,3,Bus,3.4,83.1,6.3,52.2,70.8,47.1,3.4,0,7.2,1.3,High,Yes,No,Yes,74.5
+UNI26411,Swati Roy,Data Science,3,Walk,5.6,89.5,7.0,50.8,89.8,77.3,7.3,0,7.6,6.0,Medium,Yes,Yes,Yes,82.1
+UNI26412,Vikram Ghosh,AI & ML,4,Local Train,4.0,68.5,7.9,39.7,67.8,79.5,8.1,0,8.5,5.7,High,No,No,No,65.4
+UNI26413,Rahul Saha,AI & ML,4,Local Train,5.5,74.1,6.6,65.1,75.5,76.8,4.0,1,7.2,1.5,High,No,Yes,No,79.9
+UNI26414,Shreya Roy,BCA,1,Hostel,2.2,92.1,10.0,58.9,79.4,64.1,3.3,2,5.5,4.8,Medium,No,Yes,Yes,66.0
+UNI26415,Debjit Bhattacharya,CSE,3,Bus,4.7,78.2,10.0,76.8,61.6,74.9,0.0,0,7.0,4.8,Low,No,No,Yes,78.0
+UNI26416,Ananya Das,CSE,2,Bus,5.3,60.8,3.0,80.7,51.8,59.0,8.6,1,4.8,5.2,Medium,No,Yes,Yes,78.0
+UNI26417,Subham Ghosh,BCA,2,Local Train,5.3,65.3,7.2,36.1,100.0,94.0,3.6,0,4.9,3.4,Low,No,Yes,Yes,84.8
+UNI26418,Ritam Basu,BCA,4,Hostel,3.7,76.1,8.0,86.1,55.9,74.6,2.8,0,7.2,5.3,Medium,No,No,No,75.3
+UNI26419,Arjun Basu,CSE,2,Hostel,2.7,97.4,7.6,69.2,48.5,90.7,2.3,0,7.6,6.4,Medium,No,No,Yes,75.9
+UNI26420,Nikhil Roy,BCA,1,Local Train,6.8,84.0,9.5,81.3,61.0,68.2,3.8,1,7.2,2.7,High,Yes,Yes,Yes,83.0
+UNI26421,Soumya Roy,ECE,3,Bus,3.8,67.1,1.9,59.5,67.5,84.5,6.2,2,8.3,3.8,High,No,No,Yes,69.5
+UNI26422,Kunal Das,ECE,4,Hostel,2.2,76.8,5.1,71.4,69.6,82.0,3.8,0,7.9,5.6,High,Yes,Yes,Yes,71.6
+UNI26423,Vikram Nandi,Data Science,3,Hostel,3.8,77.9,9.8,70.0,59.9,56.3,9.0,0,7.6,2.9,High,No,No,Yes,83.1
+UNI26424,Sneha Ghosh,AI & ML,2,Hostel,4.7,55.3,9.2,82.5,72.8,94.5,6.9,0,5.2,6.1,Low,No,Yes,Yes,88.1
+UNI26425,Arjun Pal,CSE,1,Bus,3.0,76.7,10.0,51.3,91.7,100.0,6.1,0,6.2,4.5,High,No,No,Yes,85.5
+UNI26426,Nikhil Chatterjee,AI & ML,2,Bus,4.8,72.5,10.0,51.4,59.9,87.3,8.9,2,7.2,6.2,High,Yes,Yes,Yes,67.5
+UNI26427,Soumya Ghosh,AI & ML,3,Walk,5.6,75.1,4.7,57.0,65.7,53.5,1.4,0,5.4,1.0,Low,Yes,Yes,Yes,72.6
+UNI26428,Debjit Saha,CSE,2,Local Train,4.1,65.5,8.9,82.7,86.7,60.6,5.4,1,5.6,6.2,Low,Yes,No,Yes,78.4
+UNI26429,Nikhil Roy,CSE,3,Hostel,5.8,82.0,6.5,85.5,49.3,41.2,7.4,0,5.3,5.4,High,No,Yes,Yes,79.3
+UNI26430,Priya Chatterjee,CSE,2,Local Train,4.0,71.7,7.4,43.3,46.4,61.0,7.4,0,6.2,5.7,Medium,No,Yes,Yes,62.8
+UNI26431,Suman Saha,AI & ML,1,Hostel,3.4,67.1,7.1,69.8,54.2,97.2,3.7,1,7.2,3.3,Low,Yes,Yes,Yes,75.6
+UNI26432,Megha Das,ECE,3,Local Train,6.7,100.0,6.2,60.8,63.3,86.8,1.4,3,8.3,7.5,High,No,Yes,Yes,77.4
+UNI26433,Sayantan Nandi,Data Science,4,Bus,5.2,72.3,6.1,57.5,79.0,58.9,0.0,1,7.0,3.2,High,Yes,No,Yes,69.1
+UNI26434,Ritam Nandi,AI & ML,4,Local Train,4.3,59.4,8.4,69.9,39.5,54.7,6.5,1,6.6,6.2,Medium,No,No,Yes,62.9
+UNI26435,Suman Dey,ECE,1,Walk,1.3,93.0,6.0,91.1,54.5,63.3,4.7,1,5.8,4.4,Medium,No,Yes,Yes,70.1
+UNI26436,Suman Roy,ECE,4,Walk,2.0,95.5,7.4,70.8,47.6,87.5,4.5,0,8.4,1.1,Low,Yes,No,Yes,85.0
+UNI26437,Vikram Dey,AI & ML,1,Bus,1.5,64.6,7.9,54.2,40.2,79.3,5.5,2,7.2,5.7,High,No,No,Yes,51.7
+UNI26438,Suman Sen,Data Science,4,Hostel,4.1,71.5,6.0,51.5,44.9,93.3,4.8,0,7.8,4.6,High,Yes,Yes,Yes,75.5
+UNI26439,Tania Sen,BCA,3,Hostel,4.1,74.8,6.5,69.6,76.7,63.4,3.5,0,5.8,3.2,Low,No,No,Yes,82.8
+UNI26440,Nikhil Saha,CSE,1,Hostel,18.0,71.9,9.1,65.8,66.6,74.1,7.2,2,5.6,4.2,High,No,No,No,75.2
+UNI26441,Priya Saha,Data Science,4,Hostel,5.8,59.1,3.9,79.8,67.4,62.4,1.0,0,7.2,9.5,Medium,Yes,Yes,Yes,81.5
+UNI26442,Suman Bhattacharya,ECE,4,Hostel,1.7,63.0,5.8,84.0,74.6,69.6,1.6,0,7.1,3.3,Low,Yes,Yes,No,77.8
+UNI26443,Arjun Mukherjee,AI & ML,3,Walk,2.0,100.0,4.6,65.8,71.8,68.0,1.1,0,8.3,6.3,Medium,No,No,Yes,64.3
+UNI26444,Ishita Pal,Data Science,2,Bus,2.7,69.1,7.4,71.5,71.7,68.2,4.0,2,6.2,4.2,Medium,No,No,Yes,67.0
+UNI26445,Subham Ghosh,ECE,3,Bus,4.9,70.1,10.0,88.6,94.8,80.6,6.9,0,6.7,4.9,High,Yes,Yes,No,97.3
+UNI26446,Subham Ghosh,ECE,4,Local Train,4.6,87.1,4.8,82.6,75.5,65.8,2.7,0,6.4,6.2,High,No,Yes,Yes,83.1
+UNI26447,Sayantan Chakraborty,AI & ML,1,Local Train,2.5,70.8,9.2,47.4,22.4,70.4,5.4,0,8.1,6.2,High,No,No,Yes,67.4
+UNI26448,Sayantan Bhattacharya,Data Science,1,Bus,3.0,68.3,9.6,39.0,73.9,59.9,7.8,3,6.1,5.3,Medium,No,No,Yes,58.0
+UNI26449,Shreya Pal,Data Science,3,Bus,4.8,63.4,3.2,40.0,80.1,89.3,10.3,1,7.8,2.7,High,No,No,No,65.7
+UNI26110,Debjit Sen,Data Science,1,Hostel,5.0,96.6,5.5,52.4,27.7,100.0,1.1,0,6.6,4.2,High,No,No,Yes,73.5
+UNI26145,Ritam Ghosh,Data Science,4,Bus,6.2,97.9,4.7,63.0,56.0,70.9,0.0,0,7.5,3.6,High,No,No,Yes,80.5
+UNI26220,Vikram Mukherjee,AI & ML,1,Local Train,4.6,69.9,4.2,63.1,53.3,41.2,7.4,2,7.8,3.4,Medium,No,No,Yes,60.6
+UNI26310,Megha Chakraborty,ECE,3,Local Train,3.5,75.8,8.8,76.5,40.9,62.0,5.3,0,6.5,6.4,Low,No,Yes,Yes,81.7

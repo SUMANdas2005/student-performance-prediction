@@ -1,34 +1,51 @@
 {
-  "dataset_rows": 1000,
-  "train_rows": 800,
-  "test_rows": 200,
-  "best_regressor": "GradientBoostingRegressor",
+  "dataset_rows": 350,
+  "train_rows": 280,
+  "test_rows": 70,
+  "best_regressor": "Ridge",
   "regression_metrics": {
-    "LinearRegression": {
-      "r2": 0.7951,
-      "mae": 4.6063,
-      "rmse": 5.7265
+    "Ridge": {
+      "r2": 0.8136,
+      "mae": 3.8448,
+      "rmse": 4.7042
     },
     "RandomForestRegressor": {
-      "r2": 0.7632,
-      "mae": 4.9491,
-      "rmse": 6.1557
+      "r2": 0.548,
+      "mae": 6.0158,
+      "rmse": 7.3251
     },
     "GradientBoostingRegressor": {
-      "r2": 0.8178,
-      "mae": 4.3585,
-      "rmse": 5.3997
+      "r2": 0.6985,
+      "mae": 5.0591,
+      "rmse": 5.9824
     }
   },
   "best_classifier": "LogisticRegression",
   "classification_metrics": {
     "LogisticRegression": {
-      "accuracy": 0.965,
-      "f1_score": 0.9817
+      "accuracy": 0.9857,
+      "f1_score": 0.9927,
+      "roc_auc": 1.0
     },
-    "RandomForestClassifier": {
-      "accuracy": 0.945,
-      "f1_score": 0.9716
+    "GradientBoostingClassifier": {
+      "accuracy": 0.9857,
+      "f1_score": 0.9927,
+      "roc_auc": 0.9338
+    },
+    "ExtraTreesClassifier": {
+      "accuracy": 0.9714,
+      "f1_score": 0.9855,
+      "roc_auc": 0.8309
+    },
+    "GaussianNB": {
+      "accuracy": 0.4714,
+      "f1_score": 0.6263,
+      "roc_auc": 0.8603
+    },
+    "MLPClassifier": {
+      "accuracy": 0.9714,
+      "f1_score": 0.9855,
+      "roc_auc": 1.0
     }
   }
 }
