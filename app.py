@@ -11,6 +11,15 @@ MODELS_DIR = ROOT_DIR / "models"
 OUTPUTS_DIR = ROOT_DIR / "outputs"
 
 st.set_page_config(page_title="Student Performance Prediction", page_icon="🎓", layout="wide")
+
+# Hide Streamlit default UI elements
+st.markdown("""
+    <style>
+        #MainMenu {visibility: hidden;}
+        header {visibility: hidden;}
+        footer {visibility: hidden;}
+    </style>
+""", unsafe_allow_html=True)
 st.title("🎓 Student Performance Prediction")
 st.write("Predict a student's **Final Score** and **Pass/Fail Status** using Machine Learning.")
 
