@@ -68,6 +68,9 @@ st.markdown("""
         margin-bottom: 1rem;
     }
 
+    /* hide slider floating value tooltip */
+    div[data-testid="stThumbValue"] { display: none !important; }
+
     /* ── Sliders ── */
     .stSlider > div > div > div > div { background: #a78bfa !important; }
     .stSlider [data-baseweb="slider"] > div:first-child {
