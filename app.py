@@ -70,6 +70,12 @@ st.markdown("""
 
     /* hide slider floating value tooltip */
     div[data-testid="stThumbValue"] { display: none !important; }
+    [data-testid="stThumbValue"] { display: none !important; }
+    .stSlider [data-testid*="Thumb"] span { display: none !important; }
+    .stSlider div[class*="thumb"] > div { display: none !important; }
+    div[class*="StyledThumbValue"] { display: none !important; }
+    div[class*="thumbValue"] { display: none !important; }
+    .stSlider [role="slider"] > div { display: none !important; }
 
     /* ── Sliders ── */
     .stSlider > div > div > div > div { background: #a78bfa !important; }
