@@ -1,8 +1,5 @@
 """Streamlit web application for Student Performance Prediction."""
 
-import json
-from pathlib import Path
-
 import joblib
 import pandas as pd
 import streamlit as st
@@ -65,7 +62,4 @@ if st.button("Predict Performance", type="primary"):
     m2.metric("Predicted Status", status)
     m3.metric("Pass Probability", f"{pass_prob:.1f}%")
 
-metrics_file = OUTPUTS_DIR / "metrics.json"
-if metrics_file.exists():
-    with st.expander("View Model Evaluation Metrics"):
-        st.json(json.loads(metrics_file.read_text()))
+
